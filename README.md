@@ -1,8 +1,8 @@
-# Recipe Finder App 🍲
+# Recipe Finder App 
 
 A simple and clean mobile application built with Flutter that allows users to search for recipes, view their details, and save their favorites.
 
-## 📸 Screenshots
+##  Screenshots
 
 
 
@@ -10,25 +10,25 @@ A simple and clean mobile application built with Flutter that allows users to se
 | :---: |:---:|:---:|
 | ![Search Screen](https://via.placeholder.com/250x500.png?text=Search+Screen) | ![Recipe Details](https://via.placeholder.com/250x500.png?text=Details+Screen) | ![Favorites Screen](https://via.placeholder.com/250x500.png?text=Favorites+Screen) |
 
-## ✨ Features
+##  Features
 
-* 🍳 **Search:** Find recipes by name from a massive online database.
-* 📖 **View Details:** Get the full instructions and an image for any recipe.
-* ❤️ **Favorites:** Save your favorite recipes for quick access later.
-* 📱 **Local Storage:** Your favorite recipes are saved directly on your device.
+*  **Search:** Find recipes by name from a massive online database.
+*  **View Details:** Get the full instructions and an image for any recipe.
+*  **Favorites:** Save your favorite recipes for quick access later.
+*  **Local Storage:** Your favorite recipes are saved directly on your device.
 
-## 🛠️ Tech Stack & Dependencies
+##  Tech Stack & Dependencies
 
 * **Framework:** Flutter
 * **Language:** Dart
 * **API Integration:** `http` package for fetching data from the API.
 * **Local Persistence:** `shared_preferences` for saving favorite recipes.
 
-## 🌐 API Used
+##  API Used
 
 This project uses the free [**TheMealDB API**](https://www.themealdb.com/) for all recipe data. A big thank you to them for providing this public service!
 
-## 🚀 Getting Started
+##  Getting Started
 
 To get a local copy up and running, follow these simple steps.
 
@@ -59,7 +59,7 @@ To get a local copy up and running, follow these simple steps.
     flutter run
     ```
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 Here are some ideas for future features to enhance the app:
 
