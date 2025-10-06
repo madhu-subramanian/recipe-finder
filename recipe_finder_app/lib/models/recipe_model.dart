@@ -14,6 +14,7 @@ class Recipe {
       id: json['idMeal'],
       name: json['strMeal'],
       instructions: json['strInstructions'],
-    )
+      thumbnailUrl: json['strMealThumb'],
+    );
   }
 }
